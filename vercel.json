@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "name": "anthropic-relay",
+  "cleanUrls": true,
+  "functions": { "api/messages.js": { "maxDuration": 60 } }
+}
